@@ -1,0 +1,1 @@
+This project involves data analysis using Microsoft Excel with multiple worksheets. The data is organized, cleaned, and summarized using Excel features such as totals and pivot tables. The project demonstrates practical skills in data structuring, aggregation, and basic analysis to derive meaningful insights from raw data.
